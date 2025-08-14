@@ -1,0 +1,156 @@
+﻿@model IEnumerable<BloodDonationSystem.Repositories.DatTV.Models.BloodSeekersDatTv>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h2 class="mb-4">Blood Seekers List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary mb-3">Create New</a>
+</p>
+
+
+<form asp-action="Index" method="get" class="mb-4 row g-3">
+    <div class="col-md-3">
+        <input type="text" name="name" value="@Context.Request.Query["name"]" class="form-control" placeholder="Search by name..." />
+    </div>
+
+    <div class="col-md-3">
+        <input type="text" name="Address" value="@Context.Request.Query["Address"]" class="form-control" placeholder="Search by address..." />
+    </div>
+
+    <div class="col-md-3">
+        <select name="locationType" class="form-select">
+            <option value="">-- Location Type --</option>
+            @foreach (var type in new List<string> { "Home", "Hospital", "Workplace" })
+            {
+                <option value="@type" selected="@(Context.Request.Query["locationType"] == type ? "selected" : null)">
+                    @type
+                </option>
+            }
+        </select>
+    </div>
+
+
+
+    <div class="col-md-3">
+        <select name="bloodGroupId" class="form-select">
+            <option value="">-- Select Blood Group --</option>
+
+            @if (ViewBag.BloodGroups != null)
+            {
+                foreach (var group in ViewBag.BloodGroups)
+                {
+                    <option value="@group.BloodGroupHienNhid"
+                            selected="@(Context.Request.Query["bloodGroupId"] == group.BloodGroupHienNhid.ToString() ? "selected" : null)">
+                        @group.BloodGroupName
+                    </option>
+                }
+            }
+        </select>
+    </div>
+
+
+
+    <div class="col-md-12 text-end">
+        <button type="submit" class="btn btn-primary">Search</button>
+        <a asp-action="Index" class="btn btn-secondary">Reset</a>
+    </div>
+</form>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>@Html.DisplayNameFor(model => model.UserAccount.FullName)</th>
+                <th>@Html.DisplayNameFor(model => model.Gender)</th>
+                <th>@Html.DisplayNameFor(model => model.Notes)</th>
+         
+                <th>@Html.DisplayNameFor(model => model.DesiredSearchRadius)</th>
+                <th>@Html.DisplayNameFor(model => model.DateOfBirth)</th>
+                <th>@Html.DisplayNameFor(model => model.IsSeeker)</th>
+                <th>@Html.DisplayNameFor(model => model.RequestedDate)</th>
+                <th>@Html.DisplayNameFor(model => model.QuantityNeeded)</th>
+                <th>@Html.DisplayNameFor(model => model.BloodGroupHienNh.BloodGroupName)</th>
+                <th>@Html.DisplayNameFor(model => model.UserLocationsDatTv.Address)</th>
+          
+                <th class="text-center">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.UserAccount.FullName)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Gender)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Notes)</td>
+       
+                    <td>@Html.DisplayFor(modelItem => item.DesiredSearchRadius) km</td>
+                    <td>@Html.DisplayFor(modelItem => item.DateOfBirth)</td>
+                    <td>@Html.DisplayFor(modelItem => item.IsSeeker)</td>
+                    <td>@Html.DisplayFor(modelItem => item.RequestedDate)</td>
+                    <td>@Html.DisplayFor(modelItem => item.QuantityNeeded)</td>
+                    <td>@Html.DisplayFor(modelItem => item.BloodGroupHienNh.BloodGroupName)</td>
+                    <td>@Html.DisplayFor(modelItem => item.UserLocationsDatTv.Address)</td>
+             
+
+                    <td class="text-center">
+                        <a asp-action="Edit" asp-route-id="@item.BloodSeekersDatTvid" class="btn btn-sm btn-warning me-1">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.BloodSeekersDatTvid" class="btn btn-sm btn-info me-1">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.BloodSeekersDatTvid" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (ViewBag.TotalCount > ViewBag.PageSize)
+    {
+        var totalPages = (int)Math.Ceiling((double)ViewBag.TotalCount / ViewBag.PageSize);
+        int currentPage = ViewBag.PageNumber;
+
+        <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center mt-4">
+
+                <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                    <a class="page-link" asp-action="Index"
+                       asp-route-pageNumber="@(currentPage - 1)"
+                       asp-route-name="@ViewBag.Name"
+                       asp-route-address="@ViewBag.Address"
+                       asp-route-locationType="@ViewBag.LocationType"
+                       asp-route-bloodGroupId="@ViewBag.BloodGroupId">
+                        Previous
+                    </a>
+                </li>
+
+                @for (int i = 1; i <= totalPages; i++)
+                {
+                    <li class="page-item @(i == currentPage ? "active" : "")">
+                        <a class="page-link" asp-action="Index"
+                           asp-route-pageNumber="@i"
+                           asp-route-name="@ViewBag.Name"
+                           asp-route-address="@ViewBag.Address"
+                           asp-route-locationType="@ViewBag.LocationType"
+                           asp-route-bloodGroupId="@ViewBag.BloodGroupId">
+                            @i
+                        </a>
+                    </li>
+                }
+
+                <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                    <a class="page-link" asp-action="Index"
+                       asp-route-pageNumber="@(currentPage + 1)"
+                       asp-route-name="@ViewBag.Name"
+                       asp-route-address="@ViewBag.Address"
+                       asp-route-locationType="@ViewBag.LocationType"
+                       asp-route-bloodGroupId="@ViewBag.BloodGroupId">
+                        Next
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+    }
+
+</div>

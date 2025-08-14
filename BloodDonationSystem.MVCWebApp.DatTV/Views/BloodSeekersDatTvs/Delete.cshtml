@@ -1,0 +1,54 @@
+﻿@model BloodDonationSystem.Repositories.DatTV.Models.BloodSeekersDatTv
+
+@{
+    ViewData["Title"] = "Delete Blood Seeker";
+}
+
+<div class="container mt-5">
+    <div class="card border-danger shadow">
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">Confirm Deletion</h3>
+        </div>
+        <div class="card-body">
+            <p class="text-danger mb-4"><strong>Are you sure you want to delete this blood seeker?</strong></p>
+
+            <dl class="row">
+                <dt class="col-sm-4">Gender</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.Gender)</dd>
+
+                <dt class="col-sm-4">Notes</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.Notes)</dd>
+
+                <dt class="col-sm-4">Status</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.Status)</dd>
+
+                <dt class="col-sm-4">Desired Search Radius</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.DesiredSearchRadius)</dd>
+
+                <dt class="col-sm-4">Date of Birth</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.DateOfBirth)</dd>
+
+                <dt class="col-sm-4">Is Seeker</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.IsSeeker)</dd>
+
+                <dt class="col-sm-4">Requested Date</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.RequestedDate)</dd>
+
+                <dt class="col-sm-4">Quantity Needed</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.QuantityNeeded)</dd>
+
+                <dt class="col-sm-4">Blood Group</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.BloodGroupHienNh.BloodGroupName)</dd>
+
+                <dt class="col-sm-4">User Email</dt>
+                <dd class="col-sm-8">@Html.DisplayFor(model => model.UserAccount.Email)</dd>
+            </dl>
+
+            <form asp-action="Delete">
+                <input type="hidden" asp-for="BloodSeekersDatTvid" />
+                <button type="submit" class="btn btn-danger me-2">Yes, Delete</button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>

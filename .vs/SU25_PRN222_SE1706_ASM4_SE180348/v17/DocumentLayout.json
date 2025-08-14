@@ -1,0 +1,505 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\bloodseekersdattvrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\bloodseekersdattvrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.services.dattv\\serviceproviders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|solutionrelative:blooddonationsystem.services.dattv\\serviceproviders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\models\\bloodseekersdattv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\models\\bloodseekersdattv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.services.dattv\\bloodseekersdattvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|solutionrelative:blooddonationsystem.services.dattv\\bloodseekersdattvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.services.dattv\\ibloodseekersdattvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|solutionrelative:blooddonationsystem.services.dattv\\ibloodseekersdattvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\controllers\\bloodseekersdattvscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\controllers\\bloodseekersdattvscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.services.dattv\\systemuseraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|solutionrelative:blooddonationsystem.services.dattv\\systemuseraccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\userlocationsdattvrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\userlocationsdattvrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\models\\userlocationsdattv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\models\\userlocationsdattv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\bloodgrouphiennhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\bloodgrouphiennhrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.services.dattv\\ibloodgrouphiennhservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|solutionrelative:blooddonationsystem.services.dattv\\ibloodgrouphiennhservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\bloodseekersdattvs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.services.dattv\\userlocationsdattvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2948EA27-10AE-89E7-AD57-9374F6DCC129}|BloodDonationSystem.Services.DatTV\\BloodDonationSystem.Services.DatTV.csproj|solutionrelative:blooddonationsystem.services.dattv\\userlocationsdattvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\account\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\account\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\views\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\views\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.repositories.dattv\\systemuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C03909-8C85-7FB1-10F8-9C1C7B82AA7E}|BloodDonationSystem.Repositories.DatTV\\BloodDonationSystem.Repositories.DatTV.csproj|solutionrelative:blooddonationsystem.repositories.dattv\\systemuseraccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|d:\\su25_prn222_se1706_asm4_se180348\\blooddonationsystem.mvcwebapp.dattv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0540065-34B3-46FC-9366-3C8475B0E18F}|BloodDonationSystem.MVCWebApp.DatTV\\BloodDonationSystem.MVCWebApp.DatTV.csproj|solutionrelative:blooddonationsystem.mvcwebapp.dattv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\UnitOfWork.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\UnitOfWork.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\UnitOfWork.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T01:43:59.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BloodSeekersDatTv.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\Models\\BloodSeekersDatTv.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\Models\\BloodSeekersDatTv.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\Models\\BloodSeekersDatTv.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\Models\\BloodSeekersDatTv.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T10:21:04.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:43:04.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceProviders.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\ServiceProviders.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Services.DatTV\\ServiceProviders.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\ServiceProviders.cs",
+              "RelativeToolTip": "BloodDonationSystem.Services.DatTV\\ServiceProviders.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswBAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T01:48:57.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BloodSeekersDatTVRepository.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\BloodSeekersDatTVRepository.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\BloodSeekersDatTVRepository.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\BloodSeekersDatTVRepository.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\BloodSeekersDatTVRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T01:15:58.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BloodSeekersDatTVService.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\BloodSeekersDatTVService.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Services.DatTV\\BloodSeekersDatTVService.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\BloodSeekersDatTVService.cs",
+              "RelativeToolTip": "BloodDonationSystem.Services.DatTV\\BloodSeekersDatTVService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T09:41:46.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBloodSeekersDatTVService.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\IBloodSeekersDatTVService.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Services.DatTV\\IBloodSeekersDatTVService.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\IBloodSeekersDatTVService.cs",
+              "RelativeToolTip": "BloodDonationSystem.Services.DatTV\\IBloodSeekersDatTVService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwBcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T09:39:13.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BloodSeekersDatTvsController.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\BloodSeekersDatTvsController.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\BloodSeekersDatTvsController.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\BloodSeekersDatTvsController.cs",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\BloodSeekersDatTvsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T10:04:06.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:43:23.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Delete.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Delete.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-30T15:33:43.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Program.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Program.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Program.cs",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T00:45:57.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Create.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Create.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Create.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T01:09:12.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABoAAAAAPo2wjOUGwCYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T00:50:10.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-30T15:25:34.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Index.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Index.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T01:11:23.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SystemUserAccountService.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\SystemUserAccountService.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Services.DatTV\\SystemUserAccountService.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\SystemUserAccountService.cs",
+              "RelativeToolTip": "BloodDonationSystem.Services.DatTV\\SystemUserAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T18:36:31.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Details.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Details.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Details.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T01:08:24.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserLocationsDatTVRepository.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\UserLocationsDatTVRepository.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\UserLocationsDatTVRepository.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\UserLocationsDatTVRepository.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\UserLocationsDatTVRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T01:50:59.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserLocationsDatTv.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\Models\\UserLocationsDatTv.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\Models\\UserLocationsDatTv.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\Models\\UserLocationsDatTv.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\Models\\UserLocationsDatTv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T07:12:47.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BloodGroupHienNHRepository.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\BloodGroupHienNHRepository.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\BloodGroupHienNHRepository.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\BloodGroupHienNHRepository.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\BloodGroupHienNHRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T00:39:37.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBloodGroupHienNHService.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\IBloodGroupHienNHService.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Services.DatTV\\IBloodGroupHienNHService.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\IBloodGroupHienNHService.cs",
+              "RelativeToolTip": "BloodDonationSystem.Services.DatTV\\IBloodGroupHienNHService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T10:11:41.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Edit.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Edit.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\BloodSeekersDatTvs\\Edit.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwHMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T06:50:32.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserLocationsDatTVService.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\UserLocationsDatTVService.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Services.DatTV\\UserLocationsDatTVService.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Services.DatTV\\UserLocationsDatTVService.cs",
+              "RelativeToolTip": "BloodDonationSystem.Services.DatTV\\UserLocationsDatTVService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:51:34.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Forbidden.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Forbidden.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Forbidden.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Forbidden.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Forbidden.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-30T15:31:44.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Logout.cshtml",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\Views\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-30T15:31:22.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SystemUserAccountRepository.cs",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\SystemUserAccountRepository.cs",
+              "RelativeDocumentMoniker": "BloodDonationSystem.Repositories.DatTV\\SystemUserAccountRepository.cs",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.Repositories.DatTV\\SystemUserAccountRepository.cs",
+              "RelativeToolTip": "BloodDonationSystem.Repositories.DatTV\\SystemUserAccountRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T01:49:02.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\appsettings.json",
+              "RelativeDocumentMoniker": "BloodDonationSystem.MVCWebApp.DatTV\\appsettings.json",
+              "ToolTip": "D:\\SU25_PRN222_SE1706_ASM4_SE180348\\BloodDonationSystem.MVCWebApp.DatTV\\appsettings.json",
+              "RelativeToolTip": "BloodDonationSystem.MVCWebApp.DatTV\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-27T00:38:27.668Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 91,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{7615f12e-922a-545a-b9a0-3305b93d08c0}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
